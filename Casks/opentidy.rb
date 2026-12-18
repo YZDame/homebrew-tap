@@ -7,7 +7,7 @@ cask "opentidy" do
   desc "Menu bar utility for tidying Finder’s Open With menu"
   homepage "https://github.com/YZDame/OpenTidy"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "OpenTidy.app"
 
